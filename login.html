@@ -1,4 +1,57 @@
 <!DOCTYPE html>
+<style>
+    body { font-family: 'Segoe UI', sans-serif; background: linear-gradient(135deg, #e0eafc 0%, #cfdef3 100%); }
+    .login-container {
+        width: 340px;
+        margin: 100px auto;
+        padding: 32px 28px;
+        background: #ffffffcc;
+        border-radius: 12px;
+        box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+    }
+    .login-container h2 {
+        text-align: center;
+        margin-bottom: 22px;
+        color: #0078d7;
+        letter-spacing: 1px;
+    }
+    .login-container label {
+        font-weight: 500;
+        color: #333;
+        margin-bottom: 6px;
+        display: block;
+    }
+    .login-container input[type="email"],
+    .login-container input[type="password"] {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0 18px 0;
+        border: 1px solid #b3c6e0;
+        border-radius: 6px;
+        background: #f7fbff;
+        transition: border-color 0.2s;
+    }
+    .login-container input:focus {
+        border-color: #0078d7;
+        outline: none;
+    }
+    .login-container button {
+        width: 100%;
+        padding: 12px;
+        background: linear-gradient(90deg, #0078d7 0%, #005fa3 100%);
+        color: #fff;
+        border: none;
+        border-radius: 6px;
+        font-size: 17px;
+        font-weight: 600;
+        cursor: pointer;
+        box-shadow: 0 2px 8px rgba(0,120,215,0.08);
+        transition: background 0.2s;
+    }
+    .login-container button:hover {
+        background: linear-gradient(90deg, #005fa3 0%, #0078d7 100%);
+    }
+</style>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -50,7 +103,7 @@
             <label for="password">Password</label>
             <input type="password" id="password" name="password" required>
 
-            <button type="submit">Login.</button>
+            <button type="submit">Login</button>
         </form>
     </div>
 </body>
